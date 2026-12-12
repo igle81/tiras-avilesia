@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-11",
-  "titulo": "Que investiguen dónde dejé las gafas",
-  "alt": "Tira cómica de tres viñetas en un laboratorio. En la primera, Güela explica que el ERC concede 309 ayudas para que investigadores desarrollen sus ideas. En la segunda, Xuan celebra que 16 ayudas corresponden a España y Güela aclara que empata con Italia. En la tercera, Xuan busca las gafas mientras las lleva puestas y pide que lo investiguen; Güela sonríe. Abajo pone hoy.avilesia.es.",
-  "fuente": {
-    "titular": "ERC awards €673 million to support 309 mid-career researchers in Europe",
-    "medio": "Consejo Europeo de Investigación (ERC)",
-    "url": "https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results"
-  },
-  "imagen": "2026-12-11.webp",
-  "ancho": 1024,
-  "alto": 576
+    "fecha":  "2026-12-12",
+    "titulo":  "Un visitante con pasado",
+    "alt":  "Tira cómica de tres viñetas en un observatorio, con Güela, una abuela de pelo blanco y chaqueta granate, y Xuan, un joven de jersey verde. En la primera, ante una ventana estrellada y un cometa, Güela dice: «El 3I/ATLAS viene de otra región de la Vía Láctea.» En la segunda, junto al telescopio, Xuan dice: «El CSIC comparó su luz con meteoritos primitivos.» En la tercera, ambos sonríen; Xuan exclama: «¡Un visitante con pasado!» y Güela responde: «Y sin fotos del viaje.» En la franja inferior pone hoy.avilesia.es.",
+    "fuente":  {
+                   "titular":  "El cometa interestelar 3I/ATLAS presenta similitudes con materiales primitivos del sistema solar",
+                   "medio":  "SINC",
+                   "url":  "https://cdn.agenciasinc.es/Noticias/el-cometa-interestelar-3i-atlas-presenta-similitudes-con-materiales-primitivos-del-sistema-solar"
+               },
+    "imagen":  "2026-12-12.webp",
+    "ancho":  1024,
+    "alto":  576
 }
