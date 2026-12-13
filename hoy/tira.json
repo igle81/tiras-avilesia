@@ -1,11 +1,16 @@
-﻿{
+{
   "fecha": "2026-12-13",
-  "titulo": "Transbordo al jardín",
-  "alt": "Tira cómica de tres viñetas con un corte bajo una ciudad: se ven un túnel de metro, agua bombeada por tuberías y un jardín regado. Xuan, joven de pelo castaño revuelto y sudadera verde, dice: «¡El metro bombeó 8 hm³ de agua en 2022!». La segunda viñeta muestra en silencio el agua que sube desde el túnel y llega a las flores. En la tercera, la Güela, con moño gris y bata azul de cuadros, dice: «Un cuarto se aprovecha.» Xuan señala el canal y responde: «¡Y hace transbordo al jardín!». En la franja inferior aparece hoy.avilesia.es entre dos laureles.",
+  "titulo": "La siguiente tarta",
+  "alt": "Tira cómica de tres viñetas ambientada en un festival de tartas de queso en Avilés. Xuan, con sudadera verde, anuncia: «¡Quince tartas de queso y el público elige la mejor!». La Güela pregunta: «¿Cuál votamos?». Xuan señala la siguiente y dice: «La siguiente: aún no la he probado». Al pie figura hoy.avilesia.es.",
   "fuente": {
-    "titular": "El oasis prohibido bajo Barcelona",
-    "medio": "SINC",
-    "url": "https://cdn.agenciasinc.es/Reportajes/el-oasis-prohibido-bajo-barcelona"
+    "titular": "La tarta de queso toma Avilés con 15 propuestas diferentes",
+    "medio": "RTPA",
+    "url": "https://www.rtpa.es/noticias-sociedad/2026-12-13/La-tarta-de-queso-toma-Aviles-con-15-propuestas-diferentes_111797166156.html"
+  },
+  "fuente_primaria": {
+    "titular": "La Cheesecake Fest llega a Avilés",
+    "medio": "La Cheesecake Fest (organización)",
+    "url": "https://laburgerfest.com/"
   },
   "imagen": "2026-12-13.webp",
   "ancho": 1024,
