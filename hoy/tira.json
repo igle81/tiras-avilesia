@@ -1,13 +1,13 @@
-{
-    "fecha":  "2026-12-12",
-    "titulo":  "Un visitante con pasado",
-    "alt":  "Tira cómica de tres viñetas en un observatorio, con Güela, una abuela de pelo blanco y chaqueta granate, y Xuan, un joven de jersey verde. En la primera, ante una ventana estrellada y un cometa, Güela dice: «El 3I/ATLAS viene de otra región de la Vía Láctea.» En la segunda, junto al telescopio, Xuan dice: «El CSIC comparó su luz con meteoritos primitivos.» En la tercera, ambos sonríen; Xuan exclama: «¡Un visitante con pasado!» y Güela responde: «Y sin fotos del viaje.» En la franja inferior pone hoy.avilesia.es.",
-    "fuente":  {
-                   "titular":  "El cometa interestelar 3I/ATLAS presenta similitudes con materiales primitivos del sistema solar",
-                   "medio":  "SINC",
-                   "url":  "https://cdn.agenciasinc.es/Noticias/el-cometa-interestelar-3i-atlas-presenta-similitudes-con-materiales-primitivos-del-sistema-solar"
-               },
-    "imagen":  "2026-12-12.webp",
-    "ancho":  1024,
-    "alto":  576
+﻿{
+  "fecha": "2026-12-13",
+  "titulo": "Transbordo al jardín",
+  "alt": "Tira cómica de tres viñetas con un corte bajo una ciudad: se ven un túnel de metro, agua bombeada por tuberías y un jardín regado. Xuan, joven de pelo castaño revuelto y sudadera verde, dice: «¡El metro bombeó 8 hm³ de agua en 2022!». La segunda viñeta muestra en silencio el agua que sube desde el túnel y llega a las flores. En la tercera, la Güela, con moño gris y bata azul de cuadros, dice: «Un cuarto se aprovecha.» Xuan señala el canal y responde: «¡Y hace transbordo al jardín!». En la franja inferior aparece hoy.avilesia.es entre dos laureles.",
+  "fuente": {
+    "titular": "El oasis prohibido bajo Barcelona",
+    "medio": "SINC",
+    "url": "https://cdn.agenciasinc.es/Reportajes/el-oasis-prohibido-bajo-barcelona"
+  },
+  "imagen": "2026-12-13.webp",
+  "ancho": 1024,
+  "alto": 576
 }
