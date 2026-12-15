@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-14",
-  "titulo": "El que cuenta",
-  "alt": "Tira cómica de tres viñetas con Xuan, de sudadera verde, su Güela, de moño gris y chaqueta de cuadros azules, y un lince ibérico. En la primera, Xuan enseña un recuento y dice: «¡El censo suma 2.663 linces!»; la Güela pregunta: «¿Y están todos?». En la segunda, un lince asoma detrás de la tablilla y marca el recuento con un lápiz. En la tercera, el lince sonríe junto a la tablilla y dice: «Falta el que cuenta». En el pie figura hoy.avilesia.es.",
-  "fuente": {
-    "titular": "El lince ibérico, cada vez más lejos de la extinción pero aún con amenazas por resolver",
-    "medio": "Agencia EFE / Diario de Navarra",
-    "fecha": "2026-12-12",
-    "url": "https://www.diariodenavarra.es/noticias/vivir/2026/12/12/lince-iberico-vez-lejos-extincion-aun-amenazas-resolver-845595-108.html"
-  },
-  "fuente_primaria": {
-    "titular": "La población de lince ibérico alcanzó los 2.663 ejemplares en 2025",
-    "medio": "MITECO",
-    "fecha": "2026-06-05",
-    "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/junio/la-poblacion-de-lince-iberico-alcanzo-los-2-663-ejemplares-en-20.html"
-  },
-  "imagen": "2026-12-14.webp",
-  "ancho": 1024,
-  "alto": 576
+    "fecha":  "2026-12-15",
+    "titulo":  "Ni le dio tiempo",
+    "alt":  "Tira cómica de tres viñetas con Xuan, joven de sudadera verde y pelo castaño revuelto, y su Güela, de moño gris y rebeca de cuadros azules. En la primera, Xuan dice: «Antes, identificar fósiles llevaba semanas». En la segunda, ambos observan un fósil diminuto bajo una lupa y un reloj. En la tercera, la Güela dice: «¡Ahora, en tres horas! Ni le dio tiempo a fosilizarse». Abajo figura hoy.avilesia.es.",
+    "fuente":  {
+                   "url":  "https://www.ebd.csic.es/divulgacion/noticias/la-inteligencia-artificial-reduce-de-semanas-varias-horas-la-identificacion-de",
+                   "medio":  "Estación Biológica de Doñana - CSIC",
+                   "titular":  "La inteligencia artificial reduce de semanas a varias horas la identificación de fósiles de insectos para reconstruir los climas del pasado",
+                   "fecha":  "2026-12-14"
+               },
+    "fuente_primaria":  {
+                            "url":  "https://doi.org/10.1016/j.ecoinf.2026.104170",
+                            "medio":  "Ecological Informatics",
+                            "titular":  "Machine learning pipeline for the identification of subfossil palaeoclimate indicators (Chironomidae, Diptera) and the study of their functional traits",
+                            "fecha":  "2026"
+                        },
+    "imagen":  "2026-12-15.webp",
+    "ancho":  1024,
+    "alto":  576
 }
