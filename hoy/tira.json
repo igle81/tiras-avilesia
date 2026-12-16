@@ -1,20 +1,13 @@
 {
-    "fecha":  "2026-12-15",
-    "titulo":  "Ni le dio tiempo",
-    "alt":  "Tira cómica de tres viñetas con Xuan, joven de sudadera verde y pelo castaño revuelto, y su Güela, de moño gris y rebeca de cuadros azules. En la primera, Xuan dice: «Antes, identificar fósiles llevaba semanas». En la segunda, ambos observan un fósil diminuto bajo una lupa y un reloj. En la tercera, la Güela dice: «¡Ahora, en tres horas! Ni le dio tiempo a fosilizarse». Abajo figura hoy.avilesia.es.",
-    "fuente":  {
-                   "url":  "https://www.ebd.csic.es/divulgacion/noticias/la-inteligencia-artificial-reduce-de-semanas-varias-horas-la-identificacion-de",
-                   "medio":  "Estación Biológica de Doñana - CSIC",
-                   "titular":  "La inteligencia artificial reduce de semanas a varias horas la identificación de fósiles de insectos para reconstruir los climas del pasado",
-                   "fecha":  "2026-12-14"
-               },
-    "fuente_primaria":  {
-                            "url":  "https://doi.org/10.1016/j.ecoinf.2026.104170",
-                            "medio":  "Ecological Informatics",
-                            "titular":  "Machine learning pipeline for the identification of subfossil palaeoclimate indicators (Chironomidae, Diptera) and the study of their functional traits",
-                            "fecha":  "2026"
-                        },
-    "imagen":  "2026-12-15.webp",
-    "ancho":  1024,
-    "alto":  576
+  "fecha": "2026-12-16",
+  "titulo": "Los Reyes y la hora barata",
+  "alt": "Tira navideña de tres viñetas con Maruja, de bata rosa y rulos, y Nel, de pijama azul. Maruja pregunta: «Nel, ¿por qué no enciendes las luces del belén?». Nel señala el temporizador: «Las he programado para cuando baje la luz». Las tres figuras de los Reyes Magos miran el precio en un móvil y Maruja remata: «Ya no siguen la estrella. Siguen el precio de la luz». Al pie figura hoy.avilesia.es.",
+  "fuente": {
+    "url": "https://www.ree.es/es/operacion/sistema-electrico/pvpc",
+    "medio": "Red Eléctrica",
+    "titular": "Precio voluntario para el pequeño consumidor (PVPC)"
+  },
+  "imagen": "2026-12-16.webp",
+  "ancho": 1024,
+  "alto": 576
 }
