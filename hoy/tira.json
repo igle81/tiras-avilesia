@@ -1,13 +1,9 @@
 {
-  "fecha": "2026-12-23",
-  "titulo": "Café de fondo",
-  "alt": "Tira cómica en tres viñetas. En la primera, Xuan, con sudadera verde y móvil, dice a la Güela: «¡Los embalses están al 57,2 %!». En la segunda, la Güela señala una jarra de agua medio llena y Xuan la mira sorprendido. En la tercera, la Güela sirve café y dice: «Pues hoy toca café con vista al fondo». Pie: hoy.avilesia.es.",
-  "fuente": {
-    "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/diciembre/la-reserva-hidrica-espanola-se-encuentra-al-57-2---de-su-capacid.html",
-    "medio": "Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)",
-    "titular": "La reserva hídrica española se encuentra al 57,2 % de su capacidad"
-  },
-  "imagen": "2026-12-23.webp",
+  "fecha": "2026-12-24",
+  "titulo": "Poco a poco",
+  "alt": "Tira cómica en tres viñetas. Xuan, con sudadera verde, pregunta a la Güela: «Güela, ¿hoy cenamos poco?». En la segunda, ella trae una bandeja de asado a una mesa llena de comida y Xuan se sorprende. En la tercera, la Güela trae otro plato y responde: «Sí, ho. Poco a poco». Pie: hoy.avilesia.es.",
+  "fuente": null,
+  "imagen": "2026-12-24.webp",
   "ancho": 1024,
   "alto": 576
 }
